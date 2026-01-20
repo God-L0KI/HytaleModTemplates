@@ -1,0 +1,21 @@
+{
+  "Group": "HytaleModTemplates",
+  "Name": "HytaleModTemplates",
+  "Version": "19.01.26-19.58",
+  "Description": "",
+  "Authors": [
+    {
+      "Name": "YourName"
+    }
+  ],
+  "ServerVersion": "*",
+  "Dependencies": {
+
+  },
+  "OptionalDependencies": {
+
+  },
+  "DisabledByDefault": false,
+  "Main": "${entry_point}",
+  "IncludesAssetPack": true
+}
